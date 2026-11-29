@@ -1,0 +1,29 @@
+# Build Artifacts
+build/
+build_vs/
+cmake-build-*/
+bin/
+lib/
+
+# Visual Studio & IDE files
+.vs/
+*.sln.docstates
+*.suo
+*.user
+*.userosscache
+*.sln.ide
+.idea/
+.vscode/
+
+# JUCE Framework (cloned locally or submodule)
+juce/
+JUCE/
+juceaide*
+
+# OS generated
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+*.exe
+*.lnk
